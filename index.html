@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Copyright (c) 2026 Aryan Patil. All rights reserved. No copying or reuse without written permission. -->
+<meta name="author" content="Aryan Patil">
+<meta name="copyright" content="Copyright 2026 Aryan Patil. All rights reserved.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aryan Patil | Founder mindset, tech builder</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/unbounded@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5/600.css">
+<style>
+:root{--bg:#000;--panel:#0d0e0c;--gold:#e8b84e;--silk:#f3f1ea;--dim:#a5a399;--sig:#62e6d0;--line:#2a281f;
+--d:'Unbounded',system-ui,sans-serif;--b:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--silk);font:400 16px/1.65 var(--b);overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sig);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+nav{position:fixed;inset:0 0 auto;z-index:9;background:#000c;backdrop-filter:blur(10px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font:700 15px var(--d);color:var(--gold)}
+nav div a{text-decoration:none;font-size:14px;margin-left:18px;color:var(--dim)}
+nav div a:hover{color:var(--silk)}
+#bar{height:2px;background:var(--gold);width:0}
+header{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding-bottom:9svh;overflow:hidden}
+#board{position:absolute;inset:0;width:100%;height:100%}
+header:after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 25%,#000d 70%,#000);pointer-events:none}
+header .wrap{position:relative;z-index:1;width:100%}
+h1{font:700 clamp(54px,15vw,150px)/.98 var(--d);letter-spacing:-.04em;margin-bottom:22px}
+h1 span{display:block;overflow:hidden;padding-bottom:.04em}
+h1 i{display:inline-block;font-style:normal;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{transform:translateY(110%)}}
+.role{font:500 clamp(17px,3vw,26px)/1.4 var(--d);color:var(--gold);min-height:1.5em}
+.role:after{content:"";display:inline-block;width:.5em;height:1em;background:var(--gold);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+header p{max-width:52ch;color:var(--dim);margin:12px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:1px solid var(--gold);border-radius:4px;padding:12px 22px;text-decoration:none;font-weight:600;cursor:pointer;background:none;color:var(--silk);font-family:var(--b);font-size:15px;transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-2px);background:#e8b84e22}
+.btn.fill{background:var(--gold);color:#000}
+section{padding:96px 0}
+h2{font:700 clamp(30px,6vw,56px)/1.1 var(--d);letter-spacing:-.03em;margin-bottom:28px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+.lead{font-size:clamp(20px,2.8vw,28px);line-height:1.5}
+.lead span{opacity:.14;transition:opacity .25s}
+.lead span.on{opacity:1}
+dl{border-top:1px solid var(--line)}
+dl div{padding:14px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--dim);font-size:13px}dd{font-weight:600}
+.marq{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;white-space:nowrap}
+.marq div{display:inline-block;animation:slide 28s linear infinite;font:500 22px var(--d);color:var(--gold)}
+.marq em{font-style:normal;margin-right:44px}
+@keyframes slide{to{transform:translateX(-50%)}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{padding:9px 16px;font-size:14px}
+.tabs button[aria-pressed=true]{background:var(--gold);color:#000}
+.chips{display:flex;flex-wrap:wrap;gap:22px 24px}
+.chip{position:relative;background:var(--panel);border:1px solid var(--line);padding:16px 20px;font-weight:600;transition:opacity .35s,transform .35s,border-color .35s}
+.chip:before,.chip:after{content:"";position:absolute;left:10px;right:10px;height:6px;background:repeating-linear-gradient(90deg,var(--gold) 0 4px,#0000 4px 11px);opacity:.6}
+.chip:before{bottom:100%}.chip:after{top:100%}
+.chip.off{opacity:.18}
+.chip.hit{border-color:var(--gold);transform:translateY(-3px)}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.screen{position:sticky;top:84px;align-self:start;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;z-index:2}
+#scope{display:block;width:100%;height:340px}
+.proj{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);color:var(--dim);padding:28px 0;cursor:pointer;font:400 16px/1.6 var(--b);transition:color .3s}
+.proj strong{display:block;font:500 clamp(20px,3vw,28px)/1.3 var(--d);margin-bottom:8px}
+.proj.on{color:var(--silk)}.proj.on strong{color:var(--gold)}
+.road{position:relative;padding-left:34px;max-width:640px}
+.road:before,.road:after{content:"";position:absolute;left:6px;top:8px;width:2px;background:var(--line);bottom:8px}
+.road:after{background:var(--gold);bottom:auto;height:var(--p,0)}
+.road li{list-style:none;margin-bottom:40px;position:relative}
+.road li:before{content:"";position:absolute;left:-34px;top:6px;width:14px;height:14px;border-radius:50%;border:3px solid var(--gold);background:#000;z-index:1}
+.road h3{font:500 20px var(--d);margin-bottom:6px}.road p{color:var(--dim)}
+#contact h2{font-size:clamp(34px,8vw,84px)}
+.links a{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;transition:padding .3s,color .3s}
+.links a:hover{padding-left:14px;color:var(--gold)}
+.links b{font:500 clamp(15px,3.2vw,26px) var(--d);overflow-wrap:anywhere}
+.links span{color:var(--dim)}
+footer{padding:30px 0 50px;color:var(--dim);font-size:14px}
+@media(max-width:760px){
+.about,.work{grid-template-columns:1fr;gap:24px}
+.screen{top:64px}#scope{height:220px}
+nav div a{margin-left:12px;font-size:13px}nav b{display:none}nav .wrap{justify-content:center}
+section{padding:68px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.lead span{opacity:1}}
+footer details{margin-top:12px;max-width:70ch}
+footer summary{cursor:pointer;color:var(--silk)}
+footer details p{margin-top:10px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>AP</b><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#contact">Contact</a></div></div><div id="bar"></div></nav>
+<header>
+<canvas id="board" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1 aria-label="Aryan Patil"><span id="n1">Aryan</span><span id="n2">Patil</span></h1>
+<div class="role" id="role">Future founder</div>
+<p>I build where hardware meets software, and I'm working towards a company of my own.</p>
+<div class="btns"><a class="btn fill" href="#work">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+</header>
+<main>
+<section id="about"><div class="wrap about">
+<div><h2>Engineer's skills, founder's goal</h2>
+<p class="lead" id="lead">I turn circuits and code into working ideas. An Electronics and Computer Science student with a builder's mindset, I work across embedded systems, web development, AI and cybersecurity. Next goal: my own software and hardware company.</p></div>
+<dl>
+<div><dt>Degree</dt><dd>B.Tech, Electronics and Computer Science</dd></div>
+<div><dt>College</dt><dd>PVPIT Budhgaon</dd></div>
+<div><dt>Focus</dt><dd>Embedded systems, software, cybersecurity</dd></div>
+<div><dt>Beyond code</dt><dd>Managing college events</dd></div>
+</dl>
+</div></section>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+<section id="skills"><div class="wrap">
+<h2>What I know</h2>
+<div class="tabs" id="tabs"></div>
+<div class="chips" id="chips"></div>
+</div></section>
+<section id="work"><div class="wrap">
+<h2>Projects</h2>
+<div class="work">
+<div class="screen"><canvas id="scope" aria-hidden="true"></canvas></div>
+<div id="list">
+<button class="proj on"><strong>Smart PCB Doctor</strong>A tool to help find faults on printed circuit boards, so repair starts with a diagnosis instead of guesswork.</button>
+<button class="proj"><strong>Smart environment control</strong>Monitoring and control of working conditions, designed for small industries.</button>
+<button class="proj"><strong>Fingerprint voting system</strong>Voters are verified by fingerprint, so each person can vote only once.</button>
+<button class="proj"><strong>Alcohol detection</strong>A sensor based system that detects alcohol and raises an alert, aimed at safety.</button>
+</div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>The road ahead</h2>
+<ul class="road" id="road">
+<li><h3>Learn</h3><p>Build strong basics in electronics, programming, data and security.</p></li>
+<li><h3>Build</h3><p>Turn coursework into working projects that solve real problems.</p></li>
+<li><h3>Launch</h3><p>Start my own software and hardware business.</p></li>
+</ul>
+</div></section>
+<section id="contact"><div class="wrap">
+<h2>Let's build something</h2>
+<div class="links">
+<a href="mailto:aryanrpatil0920@gmail.com"><span>Email</span><b>aryanrpatil0920@gmail.com</b></a>
+<a href="tel:+918793652547"><span>Phone</span><b>+91 87936 52547</b></a>
+<a href="https://www.linkedin.com/in/aryan-patil-798b3b414" target="_blank" rel="noopener"><span>LinkedIn</span><b>Aryan Patil</b></a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>&copy; 2026 Aryan Patil. All rights reserved.</p>
+<details><summary>Terms of use</summary>
+<p>The text, design, graphics, animations and code of this website are the original work of Aryan Patil unless stated otherwise. You may view the site and share its link. You may not copy, reproduce, modify, republish, sell or reuse any part of it, or present it as your own, without prior written permission.</p>
+<p>Third-party names, technologies and fonts belong to their respective owners and remain under their own licences. Unauthorised use of this work may lead to takedown requests and legal action under the Copyright Act, 1957 (India) and other applicable laws.</p>
+<p>Project descriptions are for information only and come with no warranty. For permission requests, email <a href="mailto:aryanrpatil0920@gmail.com">aryanrpatil0920@gmail.com</a>.</p>
+</details>
+<details><summary>Privacy</summary>
+<p>This site has no forms and its own code sets no cookies or analytics. Fonts load from the jsDelivr network and the hosting provider serves the pages, so both may receive technical data such as your IP address. If you email or call, your details are used only to reply.</p>
+</details>
+</div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+['n1','n2'].forEach((id,w)=>{const e=$('#'+id);e.innerHTML=[...e.textContent].map((c,i)=>`<i aria-hidden="true" style="animation-delay:${(w*5+i)*.06}s">${c}</i>`).join('')});
+const roles=['Future founder','Embedded systems builder','Web developer','Cybersecurity learner','Robotics enthusiast'];
+let r=0,c=roles[0].length,dir=-1;
+function type(){let wait=dir>0?70:35;c+=dir;
+ if(c>=roles[r].length){dir=-1;wait=1800}else if(c<=0){r=(r+1)%roles.length;dir=1}
+ $('#role').textContent=roles[r].slice(0,c)||'\u00a0';setTimeout(type,wait)}
+if(!still)setTimeout(type,2200);
+const skills={Code:['HTML','CSS','JavaScript','C','C++','Python','Java (basic)'],
+'Hardware':['Embedded systems','Robotics and automation','Industry 4.0'],
+'Data and AI':['AI and ML','DBMS','SQL','MongoDB'],
+'Security and ops':['Cybersecurity','DevOps']};
+$('#chips').innerHTML=Object.entries(skills).flatMap(([g,a])=>a.map(s=>`<div class="chip" data-g="${g}">${s}</div>`)).join('');
+['All',...Object.keys(skills)].forEach((g,i)=>{const b=document.createElement('button');b.className='btn';b.textContent=g;b.setAttribute('aria-pressed',!i);
+ b.onclick=()=>{$$('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  $$('.chip').forEach(k=>{const m=k.dataset.g===g;k.classList.toggle('off',g!=='All'&&!m);k.classList.toggle('hit',m)})};
+ $('#tabs').appendChild(b)});
+const all=Object.values(skills).flat().map(s=>`<em>${s}</em>`).join('');$('#marq').innerHTML=all+all;
+const lead=$('#lead');lead.innerHTML=lead.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');
+function onScroll(){
+ $('#bar').style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+'%';
+ const prog=(el,a,b)=>Math.min(1,Math.max(0,(innerHeight*a-el.getBoundingClientRect().top)/(el.offsetHeight+innerHeight*b)));
+ const s=$$('#lead span'),n=prog(lead,.9,.2)*s.length;s.forEach((x,i)=>x.classList.toggle('on',i<n));
+ const road=$('#road');road.style.setProperty('--p',prog(road,.8,0)*(road.offsetHeight-16)+'px');
+ // project in the reading zone becomes active
+ const mark=innerHeight*.66;$$('.proj').forEach((p,i)=>{const q=p.getBoundingClientRect();if(q.top<mark&&q.bottom>mark)pick(i)});
+}
+let cur=0;
+function pick(i){cur=i;$$('.proj').forEach((p,j)=>p.classList.toggle('on',i===j));if(still)scope(0)}
+$$('.proj').forEach((p,i)=>p.onclick=()=>pick(i));
+function fit(cv){const d=Math.min(devicePixelRatio,2),w=cv.clientWidth,h=cv.clientHeight,x=cv.getContext('2d');cv.width=w*d;cv.height=h*d;x.setTransform(d,0,0,d,0,0);return{x,w,h}}
+/* hero: circuit board with signals */
+let B,traces=[],mouse={x:-999,y:-999};
+function build(){B=fit($('#board'));traces=[];const g=26,n=Math.round(B.w/22)+14;
+ for(let i=0;i<n;i++){let x=Math.round(Math.random()*B.w/g)*g,y=Math.round(Math.random()*B.h/g)*g,pts=[[x,y]];
+  const dirs=[[1,0],[0,1],[1,1],[1,-1],[-1,0],[0,-1]];let d=dirs[i%dirs.length];
+  for(let k=0;k<4;k++){const L=(1+Math.floor(Math.random()*4))*g;x+=d[0]*L;y+=d[1]*L;pts.push([x,y]);d=dirs[Math.floor(Math.random()*dirs.length)]}
+  let len=0,seg=[];for(let k=1;k<pts.length;k++){const l=Math.hypot(pts[k][0]-pts[k-1][0],pts[k][1]-pts[k-1][1]);seg.push(l);len+=l}
+  traces.push({pts,seg,len,off:Math.random()*len,v:50+Math.random()*90})}}
+function at(t,d){for(let k=0;k<t.seg.length;k++){if(d<=t.seg[k]){const f=d/t.seg[k],a=t.pts[k],b=t.pts[k+1];return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}d-=t.seg[k]}return t.pts.at(-1)}
+function board(s){const{x,w,h}=B;x.clearRect(0,0,w,h);
+ for(const t of traces){const near=t.pts.some(p=>Math.hypot(p[0]-mouse.x,p[1]-mouse.y)<130);
+  x.strokeStyle=near?'#e8b84ecc':'#e8b84e40';x.lineWidth=near?2:1.3;x.beginPath();t.pts.forEach((p,i)=>i?x.lineTo(...p):x.moveTo(...p));x.stroke();
+  for(const p of[t.pts[0],t.pts.at(-1)]){x.beginPath();x.arc(p[0],p[1],3.5,0,7);x.stroke()}
+  const head=(t.off+s*t.v)%t.len;
+  for(let j=0;j<8;j++){const d=head-j*5;if(d<0)break;const q=at(t,d);x.fillStyle=`rgba(98,230,208,${1-j/8})`;x.fillRect(q[0]-1.5,q[1]-1.5,3,3)}}}
+const hd=$('header');
+hd.addEventListener('pointermove',e=>{const q=hd.getBoundingClientRect();mouse={x:e.clientX-q.left,y:e.clientY-q.top}});
+hd.addEventListener('pointerleave',()=>mouse={x:-999,y:-999});
+/* project screen: one drawing per project */
+let S;
+function scope(s){const{x,w,h}=S,cx=w/2,cy=h/2,u=Math.min(w,h);x.clearRect(0,0,w,h);
+ x.lineWidth=1;x.strokeStyle='#ffffff0d';for(let i=0;i<w;i+=28){x.beginPath();x.moveTo(i,0);x.lineTo(i,h);x.stroke()}for(let i=0;i<h;i+=28){x.beginPath();x.moveTo(0,i);x.lineTo(w,i);x.stroke()}
+ x.lineWidth=2;x.strokeStyle='#e8b84e';x.fillStyle='#62e6d0';x.font='600 13px Manrope,sans-serif';x.textAlign='center';
+ let label;
+ if(cur===0){const bw=u*.9,bh=u*.6,L=cx-bw/2,T=cy-bh/2-10;x.strokeRect(L,T,bw,bh);x.strokeRect(cx-bw*.14,cy-bh*.22-10,bw*.28,bh*.44);
+  for(let i=0;i<6;i++){const y=T+bh*(i+1)/7,left=i%2;x.beginPath();x.moveTo(left?L:L+bw,y);x.lineTo(cx+(left?-1:1)*bw*.14,y);x.stroke()}
+  const sy=T+(Math.sin(s*1.6)+1)/2*bh;x.fillRect(L-8,sy,bw+16,2);label='Scanning board'}
+ else if(cur===1){['Temp','Humidity','Air'].forEach((n,i)=>{const gx=w*(i+.5)/3,rad=Math.min(w/8,52),v=.55+.28*Math.sin(s*1.3+i*2);
+  x.strokeStyle='#ffffff22';x.lineWidth=7;x.beginPath();x.arc(gx,cy,rad,2.35,7.07);x.stroke();x.strokeStyle='#e8b84e';x.beginPath();x.arc(gx,cy,rad,2.35,2.35+4.72*v);x.stroke();x.fillText(n,gx,cy+5)});label='Monitoring conditions'}
+ else if(cur===2){const k=(s*.5)%1;for(let i=1;i<10;i++){const rad=i*u*.035;x.strokeStyle=i/10<k?'#62e6d0':'#e8b84e';x.beginPath();x.ellipse(cx,cy-10,rad*.8,rad,0,2.2+Math.sin(i*5)*.6,8+Math.sin(i*3)*.7);x.stroke()}label=k>.85?'Voter verified':'Reading fingerprint'}
+ else{x.beginPath();for(let i=0;i<=w;i+=3){const p=Math.exp(-(((i/w-((s*.25)%1.4-.2))/.09)**2));const y=h*.65-p*h*.4+Math.sin(i*.09+s*6)*4;i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke();
+  x.setLineDash([6,6]);x.strokeStyle='#62e6d0';x.beginPath();x.moveTo(0,h*.42);x.lineTo(w,h*.42);x.stroke();x.setLineDash([]);x.fillText('Alert level',w-52,h*.42-8);label='Sensor signal'}
+ x.fillText(label,cx,h-16)}
+let seen={board:true,scope:false};
+new IntersectionObserver(es=>es.forEach(e=>seen[e.target.id]=e.isIntersecting)).observe($('#board'));
+new IntersectionObserver(es=>es.forEach(e=>seen[e.target.id]=e.isIntersecting)).observe($('#scope'));
+let lastW=0;
+function size(){S=fit($('#scope'));if(innerWidth!==lastW){lastW=innerWidth;build()}if(still){board(3);scope(1)}}
+addEventListener('resize',size);addEventListener('scroll',onScroll,{passive:true});
+size();onScroll();
+if(!still)(function loop(ms){const s=ms/1000;if(seen.board)board(s);if(seen.scope)scope(s);requestAnimationFrame(loop)})(0);
+</script>
+</body>
+</html>
